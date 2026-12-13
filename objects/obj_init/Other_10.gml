@@ -1,7 +1,6 @@
 // -- FONTS (W/ MISC) --
 global.fnt_kettle = font_add_sprite_ext(font_kettle, "0123456789", 1, 0)
 global.comboFont = font_add_sprite_ext(font_combo, "1234567890", 1, 0);
-global.percentageFont = font_add_sprite_ext(font_percentage, "0123456789%", 1, 0);
 global.creditsfont = font_add_sprite_ext(spr_creditsfont, "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz.,:;!?%()1234567890/", 1, 2);
 global.bigfont = font_add_sprite_ext(spr_bigfont, "ABCDEFGHIJKLMNÑOPQRSTUVWXYZ!¡¿?.1234567890:ÁÄÃÀÂÉÈÊËÍÌÎÏÓÖÕÔÒÚÙÛÜÇ+", true, 0);
 global.smallfont = font_add_sprite_ext(spr_smallfont, "abcdefghijklmnopqrstuvwxyz1234567890.:!?_()", 1, 0);
@@ -172,8 +171,4 @@ _e(obj_handlerInput)
 _e(obj_handlerMusic)
 _e(obj_handlerPause)
 _e(obj_player)
-//instance_create(0,0,obj_optionModded)
-if file_exists(game_save_id+"setupdone.txt")
-	room_goto(rm_menu_mainMenu)
-else
-	instance_create(0,0,obj_setup)
+instance_create(0,0,obj_disclaimer)

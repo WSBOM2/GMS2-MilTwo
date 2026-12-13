@@ -1,17 +1,9 @@
-var _sin = ((sin(current_time/200)/1.5)+1.33)*1.33, _ox = x, _oy = y
+var _sin = ((sin(current_time/200)/1.5)+1.33)*1.33
 gpu_set_blendmode(bm_add)
 for (var i = 0; i < 24; i++)
-{
-	x = _ox + random_range(-_sin,_sin) + sin((current_time * 0.005) + (1.33 * i)) * _sin * i
-	y = _oy + random_range(-_sin,_sin) + cos((current_time * 0.005) + (1.1 * i)) * _sin * i
-    draw_sprite_ext(sprite_index, image_index, x, y, image_xscale, image_yscale, image_angle, c_red, image_alpha * abs(sin((current_time * 0.005) + (5 * i))) * _sin * 0.15)
-}
+    draw_sprite_ext(sprite_index, image_index, x  + random_range(-_sin,_sin) + sin((current_time * 0.005) + (1.33 * i)) * _sin * i, y + random_range(-_sin,_sin) + cos((current_time * 0.005) + (1.1 * i)) * _sin * i, image_xscale, image_yscale, image_angle, c_red, image_alpha * abs(sin((current_time * 0.005) + (5 * i))) * _sin * 0.15)
 gpu_set_blendmode(bm_normal)
-x = _ox + random_range(-_sin,_sin)
-y = _oy + random_range(-_sin,_sin)
-draw_sprite_ext(sprite_index, image_index, x, y, image_xscale, image_yscale, image_angle, image_blend, image_alpha)
-x = _ox
-y = _oy
+draw_sprite_ext(sprite_index, image_index, x + random_range(-_sin,_sin), y + random_range(-_sin,_sin), image_xscale, image_yscale, image_angle, image_blend, image_alpha)
 buffer_effect--
 if buffer_effect <= 0
 {

@@ -12,14 +12,6 @@ shader_reset();
 
 draw_set_alpha(hudAlpha);
 
-if (TVsprite != spr_mainmenu_tvStatic)
-{
-    draw_sprite(spr_tapestatus, 0, 732, 267);
-    draw_set_halign(fa_center);
-    draw_set_font(global.percentageFont);
-    draw_text(732, 267, string("{0}%", round(percentageReal)));
-}
-
 if (scene != 2)
 {
 	for (var i = 0; i < array_length(saveFiles[selectedMode]); i++)

@@ -1,0 +1,7 @@
+draw_set_alpha(image_alpha)
+draw_set_colour(c_white)
+draw_set_font(global.npcfont)
+draw_set_halign(0)
+draw_set_valign(0)
+draw_textEX(x, y, $"[wave]What's Shakin Bacon: Oh Mil-Two? [shake](Version {ver})[clear]##This is an unofficial extension of WSB,#it is still working in progress!##Please report any bugs within the [wave]discord server[clear]..####[wave]Press [J] to continue")
+draw_set_alpha(1)

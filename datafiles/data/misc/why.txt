@@ -11,5 +11,5 @@
     "spr_preoutman_breakdance", "spr_skatenic_rollgetup", "spr_skatenic_mach3turnfall",
     "spr_skatenic_mach3turn", "spr_skatenic_mach2turn", "spr_skatenic_mach2turnfall",
     "spr_skatenic_mach3jump", "spr_skatenic_rollstart", "spr_player_gateslamfake",
-    "spr_juiceboxcage_dead", "spr_milton_mach3turnfall"
+    "spr_juiceboxcage_dead"
   ],

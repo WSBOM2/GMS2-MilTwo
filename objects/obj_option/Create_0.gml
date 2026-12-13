@@ -32,8 +32,6 @@ enum optionstype
 	modded,
 	modded_old,
 	modded_custom,
-	credits,
-	anchor_credits,
 }
 
 var addBackground = function(arg0 = [], arg1, arg2 = 0)
@@ -165,12 +163,6 @@ add_option_press(category, "option_controls", function()
 add_option_press(category, "option_modded", function()
 {
     goto_menu(optionstype.modded);
-}, new addPause_icon(8));
-add_option_press(category, "option_credits", function()
-{
-	buffer = 2
-	event_user(0)
-    goto_menu(optionstype.credits);
 }, new addPause_icon(8));
 array_push(menus, category);
 var AUDIO = create_menu(optionstype.audio, optionstype.anchor_left, 48, function()
@@ -536,7 +528,8 @@ add_option_ext(DEADZONES, optionstype.element_slider, "option_controls_controlle
 }, global.gamepadDeadzones.press * 100, 100);
 
 nonmod_menu = false
-modded_save_options = function(){
+modded_save_options = function()
+{
 	xdata_open(wsbMOmInfo.opt);
 	for (var i = 0; i < array_length(wsbMOmInfo.options); i++)
 	{
@@ -571,6 +564,10 @@ add_option_press(MODDED, "option_modded_menuonline", function()
 		doUnpause()
 	generalReset()
 	room_goto(rm_menu_onlineSetup)
+});
+add_option_press(MODDED, "option_credits", function()
+{
+	instance_create(0,0,obj_miltwoCredits)
 });
 array_push(menus, AUDIO);
 array_push(menus, VIDEO);
@@ -633,9 +630,3 @@ add_option_ext(MODDED_CUSTOM, optionstype.element_toggle, "option_modded_spammab
 }, global.modded_spammabletaunt, 1);
 array_push(menus, MODDED_CUSTOM);
 array_push(menus, MODDED_CUSTOM);
-
-var CREDITS = create_menu(optionstype.credits, optionstype.anchor_credits, 48, function()
-{
-    goto_menu(optionstype.mainpage);
-});
-array_push(menus, CREDITS);

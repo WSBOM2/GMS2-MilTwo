@@ -128,7 +128,7 @@
     "spr_player3_wallsplat"
   ],
   [
-    "MrAlt-",
+    "MrAlt",
     "artist : coder : level designer",
 
     "tilespr_frontyard", "tilespr_hotel2", "tilespr_beach"
@@ -142,7 +142,7 @@
     "spr_gate_milkshakeBG"
   ],
   [
-    "baconlarra444",
+    "BaconLarra444",
     "volunteered artist",
 
     "spr_skatenic_groundpoundstart", "spr_skatenic_groundpound", "spr_skatenic_groundpoundland",
@@ -180,9 +180,21 @@
     "spr_hipnatuese_intro"
   ],
   [
-    "uhhh_guys",
+    "Uhhh_Guys",
     "volunteered artist",
 
     "spr_tv_escapeB1"
+  ],
+  [
+    "Nyeeh0058",
+    "volunteered artist",
+
+    "spr_milton_mach3turnfall", "spr_magician_wait1", "spr_magician_wait2"
+  ],
+  [
+    "LuigiSC692ndAlt",
+    "volunteered artist",
+
+    "spr_preoutman_mach"
   ]
 ]
