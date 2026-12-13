@@ -1,2 +1,2 @@
-blink = !blink;
-alarm[0] = 3;
+blink = !blink
+alarm[0] = 3
