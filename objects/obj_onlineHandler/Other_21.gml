@@ -1,4 +1,4 @@
-///@description race mode - activate
+///@description Race Mode : Activate
 if idds == 0 && !global.prophuntmode.active
 {
 	if instance_exists(obj_onlineLevelSelect)

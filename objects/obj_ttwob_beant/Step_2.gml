@@ -22,7 +22,7 @@ if (hitstun.is == false)
             image_speed = 0.35;
             hsp = 0;
             sprite_index = spr_idle;
-			if distance_to_object(_plrid) < 400 //in range type shit
+			if distance_to_object(_plrid) < 400
 			{
 				var _xscale = sign(_plrid.x - x)
 				if _xscale != 0

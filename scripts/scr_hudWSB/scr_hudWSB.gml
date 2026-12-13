@@ -344,9 +344,7 @@ function scr_hudWSB_draw()
 		}
 		else
 		{
-			var _p = 0 //its if below cuz more later maybe uhh idk
-			if obj_player.character == chars.milton
-				_p = 1
+			var _p = obj_player.character == chars.milton
 			var _heh = (sprite_index != _sprites.turnon && sprite_index != _sprites.off)
 		    if _heh
 		        draw_sprite_ext(_sprites.bg, 0, x, y - offset + _offset2,1,1,0,backindex,1);
@@ -398,8 +396,8 @@ function scr_hudWSB_draw()
 	        draw_sprite(spr_timerMoon, current_time/(1000/60)*0.35, x + (_width / 2) + 10, _realy);
 	        draw_sprite(spr_timerBar_flame, current_time/(1000/60)*0.35, (x - (_width / 2) - 42) + (_width * _chunkFill), _realy);
 	        
-			var _s = wrap(global.escapeTimer / 60, 0, 59); var _t = _s < 10 ? "0" : "" //no , var thing cuz use brain
-			draw_text(x, _realy - 24, $"{wrap(global.escapeTimer / 3600, 0, 59)}:{_t}{_s}");
+			var _s = wrap(global.escapeTimer / 60, 0, 59); var _t = _s < 10 ? "0" : ""
+			draw_text(x, _realy - 24, $"{wrap(global.escapeTimer / 3600, 0, 59)}:{_t}{_s}")
 	    }
 	    else
 	        y = 640

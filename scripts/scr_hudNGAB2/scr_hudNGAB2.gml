@@ -255,12 +255,10 @@ function scr_hudNGAB2_draw()
 	{
         draw_set_halign(1)
 		draw_set_font(global.font_hudNGAB2_credits)
-		var _s = wrap(global.escapeTimer / 60, 0, 59); var _t = _s < 10 ? "0" : "" //no , var thing cuz use brain
+		var _s = wrap(global.escapeTimer / 60, 0, 59); var _t = _s < 10 ? "0" : ""
 		draw_text(480, 150, $"{wrap(global.escapeTimer / 3600, 0, 59)}:{_t}{_s}")
 		draw_set_halign(0)
 	}
-    
-    //draw_sprite_ext(spr_fiveish, ish_index, xx - 200, yy, ish_size, ish_size, ish_rot, c_white, 1);
 }
 function scr_hudNGAB2_clean()
 {

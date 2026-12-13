@@ -21,7 +21,7 @@ enum chars
 	milton,
 	skatenic,
 	
-	//era fucks
+	//eras
 	bacon_twist,
 	bacon_redem,
 	bacon_dream,
@@ -106,6 +106,7 @@ global.racemode = {
 }
 
 // -- LEVEL SELECT --
+
 global.levels_worldNames = ["Lunch Hour", "Happy Holidays", "Ports And Stuff"]
 global.levels_arr = []
 array_push(global.levels_arr, [
@@ -127,15 +128,15 @@ array_push(global.levels_arr, [
 ])
 
 // -- ONLINE --
-global.server = -4;
-global.client = -4;
-global.connected = false;
+global.server = -4
+global.client = -4
+global.connected = false
 
-// -- the rest ahahah --
+// -- misc --
 global.secretOriginRoom = -4
 generalReset()
 
-// -- load shit im killing myself --
+// -- load dictionary --
 ds_map_clear(global.stringDict)
 var _files = [], _fn = file_find_first("data/misc/dict/*.json", fa_none)
 while _fn != ""
@@ -160,7 +161,7 @@ for (var i = 0; i < array_length(_files); i++)
 	catch(e){}
 }
 
-// -- CREATE HAHAHA --
+// -- create objects --
 var _e = function(_obj){if !instance_exists(_obj) instance_create(0,0,_obj)}
 _e(obj_shell)
 _e(obj_handlerAfterimage)

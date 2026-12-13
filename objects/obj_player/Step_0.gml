@@ -190,7 +190,7 @@ if !hitstun.is
     else
         image_alpha = 1
     
-    if state == scr_player_walkfront && (sprite_index == sprites.walkfront || sprite_index == spr_player_walkfrontfake)
+    if state == scr_player_walkfront && sprite_index == sprites.walkfront
         image_blend = make_colour_hsv(0, 0, (image_index / image_number) * 255)
     else
         image_blend = c_white

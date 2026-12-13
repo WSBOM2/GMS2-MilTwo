@@ -9,8 +9,8 @@
   "name":"obj_cutsceneTrigger",
   "overriddenProperties":[],
   "parent":{
-    "name":"Unused",
-    "path":"folders/Objects/Unused.yy",
+    "name":"Unsorted",
+    "path":"folders/Objects/Stage Elements/Misc/Unsorted.yy",
   },
   "parentObjectId":null,
   "persistent":false,

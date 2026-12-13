@@ -68,7 +68,7 @@ function parse_textEX(arg0, arg1, arg2)
             case "[":
                 var containedStr = "", c = i + 1
 				// would freeze game if didn't end (using "while true")
-				// could happen in exploitive string dicts
+				// could happen in "exploitive strings"
 				// v
                 while c <= string_length(arg0) //while true
                 {
@@ -95,7 +95,7 @@ function parse_textEX(arg0, arg1, arg2)
                             _str[0] = 1
                             _str[8] = scr_compileIconText(containedStr)
                             _lX += 32 //sprite_get_width(_str[8][2])
-							// ^ just do 32 cuz they dont change size IDIOT BURGER
+							// ^ just do 32px since the sprite is always that size!
                             array_push(_stringArr, _str)
                             break
                         case "wave": case "wave2": case "wave2nshake": case "shake":

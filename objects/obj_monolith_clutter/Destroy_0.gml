@@ -30,7 +30,6 @@ if (ds_list_find_index(global.saveroom, id) == -1)
 	        image_index = other.image_index;
 	    }
 		shake_camera(max(2,abs(obj_player.hsp)), 20)
-		//too much? yeah. do i care? no. is it fucking rad lookin'? HELL YEAH, MILTON RULES!!
 	}
 	else
 	{

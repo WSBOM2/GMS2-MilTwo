@@ -3,7 +3,7 @@
 	"online_rank_laps": " beat {0} ({1} Rank - Lap {2})",
 	"online_level_enter": " went to {0}",
 	"online_level_exit": " went back to the Hub!",
-	"online_caught": "HEY GUYS! I TRIED TO USE '{0}', I'M A CHEATY CHEATER",
+	"online_caught": "tried to use '{0}'",
 
 	"online_prophunt_caught":" has been caught by ",
 	"online_prophunt_waitphase_hunters": "Waitin' for props to hide...\nNo lookin'..!",

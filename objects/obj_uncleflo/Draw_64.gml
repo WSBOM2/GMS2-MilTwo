@@ -9,7 +9,7 @@ if textOld != text
 		surface_resize(surf, 896, ceil(140.16 * borderscaleYmult))
 	else
 		surf = surface_create(896, ceil(140.16 * borderscaleYmult))
-	borderY = -140.16 * borderscaleYmult //revert position, no peeking!
+	borderY = -140.16 * borderscaleYmult
 }
 
 if borderY < -140.16 * borderscaleYmult exit

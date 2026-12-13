@@ -11,7 +11,6 @@ tauntInst = -4;
 sprite_index = spr_intro;
 depth = 15;
 
-//intro effect?
 create_particleStatic(spr_parryeffect,x,y,1,depth+1)
 create_particleStatic(spr_kungfueffect,x,y,1,depth+1)
 repeat 8

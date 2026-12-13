@@ -23,10 +23,7 @@ else
 		else if mky_taunt2
 		{
 			global.connected = false
-			if global.server == -4 //client
-				network_destroy(global.client)
-			else
-				network_destroy(global.server)
+			network_destroy(global.server == -4 ? global.client : global.server)
 			instance_destroy(obj_onlineHandler)
 			instance_destroy(obj_onlinePlayer)
 			instance_destroy(obj_onlineTauntEffect)

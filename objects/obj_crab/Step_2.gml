@@ -15,7 +15,6 @@ if (hitstun.is == false)
             with instance_place(x + hsp + xscale, y, obj_destructibles) instance_destroy()
 			with instance_place(x + hsp + xscale, y, obj_stupidcabbit) instance_destroy()
             
-			// lovely i know vvv
             if (
 				place_meeting(x + hsp + xscale, y, obj_solid) &&
 				!place_meeting(x + hsp + xscale, y, obj_metalblock) &&

@@ -56,21 +56,9 @@ add_music = function(arg0, arg1, arg2, arg3 = function()
     secret = arg1;
     func = arg3;
 };
-/*
-ds_map_add(musicDetails, yard_1, new add_music("event:/Music/W1/Monolith Mangrove/mangrove", "event:/Music/W1/Monolith Mangrove/mangrovesecret", -4, function()
-{
-    var _s = 0;
-    
-    if (room == yard_9 || room == yard_10 || room == yard_11)
-        _s = 1;
-    
-    fmod_studio_event_instance_set_parameter_by_name(musicInst, "state", _s);
-}));
-*/
 ds_map_add(musicDetails, hotel_start, new add_music("event:/Music/W1/hub", -4, -4));
 ds_map_add(musicDetails, hotel_1, new add_music("event:/Music/W1/hub", -4, -4));
 ds_map_add(musicDetails, tutorial_1, new add_music("event:/Music/W1/tutorial", -4, -4));
-//ds_map_add(musicDetails, shell_1, new add_music("event:/Music/W1/Shell City/city", "event:/Music/W1/Shell City/citysecret", -4));
 ds_map_add(musicDetails, beach_1, new add_music("event:/Music/W1/Berry Beach/shores", "event:/Music/W1/Berry Beach/shoressecret", -4));
 ds_map_add(musicDetails, castle_1, new add_music("event:/Music/W2/Castle Pumpkinstein/castle", -4, -4));
 ds_map_add(musicDetails, rm_menu_levelSelect, new add_music("event:/Music/Ost/mainmenu", -4, -4));

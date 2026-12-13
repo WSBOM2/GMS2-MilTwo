@@ -1,4 +1,4 @@
-///@description hunt mode - activate
+///@description PropHunt Mode : Activate
 if idds == 0 && !global.racemode.active
 {
 	if instance_exists(obj_onlineLevelSelect)

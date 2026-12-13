@@ -77,12 +77,12 @@ _realY += irandom_range(_cameraShake, -_cameraShake) + (instance_exists(obj_hand
 camera_set_view_pos(view_camera[0], _realX, _realY)
 camera_set_view_size(view_camera[0], camera.width, camera.height)
 
-var _xc = _realX+camera.width/2, _yc = _realY+camera.height/2, _si = max(camera.width/1.23, 712) //< sweet spot
+var _xc = _realX+camera.width/2, _yc = _realY+camera.height/2, _si = max(camera.width/1.23, 712)
 var _pad = [
-	obj_levelgate, obj_uncleflo, obj_floorgate, obj_dresser, //hub shyte
-	obj_secret, obj_secretStart, //playground secrets shyte
-	obj_collect, obj_bigcollect, obj_collect_escape, obj_bigcollect_escape, //coalet shyte
-	obj_baddie //those bad bitches shyte
+	obj_levelgate, obj_uncleflo, obj_floorgate, obj_dresser,
+	obj_secret, obj_secretStart,
+	obj_collect, obj_bigcollect, obj_collect_escape, obj_bigcollect_escape,
+	obj_baddie
 ]
 for (var i = 0; i < array_length(_pad); i++)
 {

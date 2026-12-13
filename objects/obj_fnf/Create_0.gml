@@ -193,7 +193,7 @@ epichitnoteee = function(dirNote, holdNote, distanceToPerfect = 0, endpart = fal
 			pal = 2+dirNote mod 4
 		}
 	}
-	else if holdNote //also for daddy queerest hahahaha!
+	else if holdNote
 	{
 		with instance_create_depth(0,0,0,obj_fnf_arrowspla)
 		{

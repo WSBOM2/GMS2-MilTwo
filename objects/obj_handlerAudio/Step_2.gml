@@ -10,7 +10,6 @@ fmod_studio_system_set_parameter_by_name("MasterVolume", global.MasterVolume, tr
 unfoxusvol = approach(unfoxusvol, !window_has_focus() && global.unfocus_mute, 0.05)
 fmod_studio_system_set_parameter_by_name("unfocusMute", unfoxusvol, true)
 
-//FUCK AUDIO BALANCING FUCK YOU FMOD FUCK YOU FUCK YOU I HATE YOU
 audio_master_gain((1-(unfoxusvol*unfoxusvol)) * ((global.MasterVolume+global.MasterVolume+sin(global.MasterVolume*pi/2))/3) * 0.9)
 audio_group_set_gain(ag_sound, ((global.SfxVolume+global.SfxVolume+sin(global.SfxVolume*pi/2))/3) * 1.05, 0)
 audio_group_set_gain(ag_music, ((global.MusicVolume+global.MusicVolume+sin(global.MusicVolume*pi/2))/3), 0)

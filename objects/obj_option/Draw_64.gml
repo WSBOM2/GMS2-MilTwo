@@ -408,9 +408,6 @@ switch (m.anchor)
 			{
 				buffer = 2
 				miltwocredits_extendview_enabled = true
-				// make it show miltwocredits_credits
-				// and not miltwocredits_creditsshow for ONE PERSON
-				// make it like a slideshow and support music (sfx is too low effort, no need to credit) too
 			}
 		
 			var _xx = 228, _yy = 64 - miltwocredits_yoffset
@@ -438,8 +435,8 @@ switch (m.anchor)
 				if kil > 3
 				{
 					var _show = (floor(current_time / 500) + ((current_time % 500 > 300) ? power((current_time % 500 - 300) / 200, 3) : 0)) % (kil - 2)
-					var jf = round(_show) + 2, globalfuckeryoffset = 16
-					var fuckme = 48 + ((kil - 2) / 2) * globalfuckeryoffset
+					var jf = round(_show) + 2, globalferyoffset = 16
+					var fme = 48 + ((kil - 2) / 2) * globalferyoffset
 					for (var j = 2; j < kil; j++)
 					{
 						if j != jf
@@ -447,7 +444,7 @@ switch (m.anchor)
 							var _xx2 = wrap2(((j - 2) - _show), -(kil - 2) / 2, (kil - 2) / 2), _t = max(0, 1 - abs(wrap2((_show - (j - 2)), -(kil - 2) / 2, (kil - 2) / 2)))
 							var _w = sprite_get_width(ki[j]), _h = sprite_get_height(ki[j])
 							var _spd = (sprite_get_speed_type(ki[j]) == spritespeed_framespersecond ? ((current_time/1000)*sprite_get_speed(ki[j])) : ((current_time/1000)*room_speed*sprite_get_speed(ki[j])))*0.35
-							draw_sprite_stretched_ext(ki[j], _spd, _xx + fuckme + _xx2 * globalfuckeryoffset-_w/2, _yy-_h/2, _w, _h, c_white, lerp(0.125, 1, _t))
+							draw_sprite_stretched_ext(ki[j], _spd, _xx + fme + _xx2 * globalferyoffset-_w/2, _yy-_h/2, _w, _h, c_white, lerp(0.125, 1, _t))
 						}
 					}
 					if jf >= 2 && jf < kil
@@ -455,7 +452,7 @@ switch (m.anchor)
 						var _xx2 = wrap2(((jf - 2) - _show), -(kil - 2) / 2, (kil - 2) / 2), _t = max(0, 1 - abs(wrap2((_show - (jf - 2)), -(kil - 2) / 2, (kil - 2) / 2)))
 						var _w = sprite_get_width(ki[jf]), _h = sprite_get_height(ki[jf])
 						var _spd = (sprite_get_speed_type(ki[jf]) == spritespeed_framespersecond ? ((current_time/1000)*sprite_get_speed(ki[jf])) : ((current_time/1000)*room_speed*sprite_get_speed(ki[jf])))*0.35
-						draw_sprite_stretched_ext(ki[jf], _spd, _xx + fuckme + _xx2 * globalfuckeryoffset-_w/2, _yy-_h/2, _w, _h, c_white, lerp(0.125, 1, _t))
+						draw_sprite_stretched_ext(ki[jf], _spd, _xx + fme + _xx2 * globalferyoffset-_w/2, _yy-_h/2, _w, _h, c_white, lerp(0.125, 1, _t))
 					}
 				}
 				else if kil == 3

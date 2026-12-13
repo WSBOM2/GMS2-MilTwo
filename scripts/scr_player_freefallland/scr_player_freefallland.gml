@@ -29,6 +29,7 @@ function scr_player_freefallland()
             state = scr_player_jump;
             sprite_index = sprites.spinout;
             vsp = 2;
+			exit
         }
         
         if (sprite_index == sprites.groundpoundland || sprite_index == sprites.divebombland)
@@ -36,6 +37,7 @@ function scr_player_freefallland()
             state = scr_player_normal;
             image_index = 0;
             sprite_index = sprites.land;
+			exit
         }
         
         if (sprite_index == sprites.piledriverend)
@@ -44,6 +46,7 @@ function scr_player_freefallland()
             vsp = -8;
             image_index = 0;
             sprite_index = sprites.fall;
+			exit
         }
     }
 }

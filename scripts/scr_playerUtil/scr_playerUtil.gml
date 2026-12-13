@@ -149,7 +149,6 @@ function generalReset()
 		}
 	}
 	
-	//escape
 	global.escapeActive = false
 	global.escapeTimer = 7200
 	global.escapeMaxTimer = global.escapeTimer
@@ -318,11 +317,6 @@ function doTaunt(_force = false, _supertauntenabled = true)
     }
 }
 
-//arg0 = sprite (sprite ref)
-//arg1 = era (int)
-
-//btw tvs are like spr_tv_idle > spr_tv_idleB1
-
 global.__baconera_cache = ds_map_create()
 function get_baconera(arg0, arg1, notexists_returnnone = false)
 {
@@ -366,17 +360,11 @@ function playerUtil_realSpr()
 
 function playerUtil_spr(_e)
 {
-	// this code is so bad that i litterally cried over it once,
-	// and that was right before i started writing this comment
-	
-	// please like and subscribe to meh for no cry wah wah trust
-	
     var st = 
     {
         player: {},
         tv: {}
-    };
-	
+    }
 	st.player.patcolours = get_baconera(spr_playerPatCol, _e)
 	st.player.palettepreview = get_baconera(spr_dressermenu_palgrid, _e)
 	st.player.palette = get_baconera(spr_playerPal, _e)
@@ -428,16 +416,16 @@ function playerUtil_spr(_e)
 	}
 	
 	// optional animations
-	st.player.idleEscape = get_baconera(spr_player3_idleEscape, _e, 1);
-	st.player.moveEscape = get_baconera(spr_player3_moveEscape, _e, 1);
-	st.player.idleanim1 = get_baconera(spr_player_idleanim1, _e, 1);
-	st.player.idleanim2 = get_baconera(spr_player_idleanim2, _e, 1);
-	st.player.idleanim3 = get_baconera(spr_player_idleanim3, _e, 1);
-	st.player.idleanim4 = get_baconera(spr_player_idleanim4, _e, 1);
-	st.player.idleanim5 = get_baconera(spr_player_idleanim5, _e, 1);
-	st.player.finisher1 = get_baconera(spr_player_finisher1, _e); // but not this one since fuck you
-	st.player.finisher2 = get_baconera(spr_player_finisher2, _e, 1);
-	st.player.finisher3 = get_baconera(spr_player3_finisher3, _e, 1);
+	st.player.idleEscape = get_baconera(spr_player3_idleEscape, _e, 1)
+	st.player.moveEscape = get_baconera(spr_player3_moveEscape, _e, 1)
+	st.player.idleanim1 = get_baconera(spr_player_idleanim1, _e, 1)
+	st.player.idleanim2 = get_baconera(spr_player_idleanim2, _e, 1)
+	st.player.idleanim3 = get_baconera(spr_player_idleanim3, _e, 1)
+	st.player.idleanim4 = get_baconera(spr_player_idleanim4, _e, 1)
+	st.player.idleanim5 = get_baconera(spr_player_idleanim5, _e, 1)
+	st.player.finisher1 = get_baconera(spr_player_finisher1, _e)
+	st.player.finisher2 = get_baconera(spr_player_finisher2, _e, 1)
+	st.player.finisher3 = get_baconera(spr_player3_finisher3, _e, 1)
 	
 	//misc
 	st.player.collect1 = get_baconera(spr_collect1, _e)
@@ -447,7 +435,7 @@ function playerUtil_spr(_e)
 	st.player.collect5 = get_baconera(spr_collect5, _e)
 	
 	
-	// teev
+	// tv
 	st.tv.bg = get_baconera(spr_tv_bg, _e);
     st.tv.off = get_baconera(spr_tv_off, _e);
 	st.tv.empty = get_baconera(spr_tv_empty, _e);

@@ -92,7 +92,7 @@ else
 		beat = false
 }
 
-//bopppp canmeraa and icons
+//bop camera and icons
 if beat
 {
 	iconZoom += 0.08 * ((curBeat mod 2 == 0) + 1)
@@ -259,7 +259,7 @@ for (var i = 0; i < array_length(sturmtimer); i++)
 	sturmtimer[i] = approach(sturmtimer[i], 0, 0.1)
 }
 
-//making camera acutltyasyaqyu do shit
+//camera
 var _mGP_gameX = 0, _mGP_gameY = 0, _obj = -4
 if instance_exists(obj_fnf_chardad) && obj_fnf_chardad.singtime > 0 && !obj_fnf_charbf.singtime > 0
 	_obj = obj_fnf_chardad

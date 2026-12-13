@@ -20,7 +20,7 @@ else
 				show_debug_message($"transfering file: {files[i]}")
 				
 				var _og = $"{dir}/{files[i]}", _tar = $"{game_save_id}/{files[i]}"
-				if file_exists(_tar) //please just work idk man
+				if file_exists(_tar)
 				{
 					var _d = $"{game_save_id}/transferbackup"
 					if !directory_exists(_d)
@@ -28,7 +28,7 @@ else
 					file_copy(_tar, $"{_d}/{files[i]}")
 					file_delete(_tar)
 				}
-				file_copy(_og, _tar) //please just work idk man number two
+				file_copy(_og, _tar)
 				
 				if file_exists(game_save_id+files[i])
 				{

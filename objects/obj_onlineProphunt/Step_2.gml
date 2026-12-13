@@ -16,7 +16,4 @@ instance_destroy(obj_magicianPickup, false)
 instance_destroy(obj_secret, false)
 instance_destroy(obj_secretStart, false)
 
-instance_destroy(obj_bacadmad, false)
-instance_destroy(obj_baconsmacon, false)
-instance_destroy(obj_baconsmacon_dead, false)
 instance_destroy(obj_hipnatuese, false)

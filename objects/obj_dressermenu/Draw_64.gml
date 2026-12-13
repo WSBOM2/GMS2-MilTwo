@@ -59,11 +59,9 @@ _p(0,selectadd,_x,_y)
 draw_set_halign(1)
 draw_set_valign(1)
 var _sl1 = selectthinglrp >= 0.5 ? oldoldSelect : select
-var _n = ""
-if _sl1 == chars.soda
-	_n = string_dict($"character_{global.PlayerCharacters[_sl1].ps}{clamp(select_pal[_sl1]-1, 0, sprite_get_width(spr_playersoda_idle)-1)}")
-else
-	_n = string_dict($"character_{global.PlayerCharacters[_sl1].ps}")
+var _n = $"character_{global.PlayerCharacters[_sl1].ps}"
+if (_sl1 == chars.soda) _n += $"{clamp(select_pal[_sl1]-1, 0, sprite_get_width(spr_playersoda_idle)-1)}"
+_n = string_dict(_n)
 if palmode_lrp < 1
 {
 	draw_set_font(global.creditsfont)

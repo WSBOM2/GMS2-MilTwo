@@ -1,3 +1,1 @@
-trigger = function()
-{
-};
+trigger = -4

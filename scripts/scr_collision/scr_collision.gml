@@ -8,19 +8,6 @@ function scr_collision_init()
 function scr_collision()
 {
     var o_x = x, o_y = y, finalHsp = round(hsp), finalVsp = round(vsp)
-	//fuck off moving platforms
-	/*
-	with obj_ttwob_log
-	{
-		var _pp = place_meeting(x,y-1,other)
-		var _pr = place_meeting(xprevious,yprevious-1,other)
-		if (_pp && scr_collision_platformCheck(other, 0)) || (_pr && scr_collision_platformCheck(other, yprevious - y))
-		{
-			//finalHsp += round(x - xprevious)
-			finalVsp += round(y - yprevious)
-		}
-	}
-	*/
 	if finalVsp != 0
 	{
 	    repeat abs(finalVsp)
