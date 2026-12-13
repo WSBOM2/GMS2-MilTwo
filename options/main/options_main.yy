@@ -3,7 +3,7 @@
   "%Name":"Main",
   "name":"Main",
   "option_allow_instance_change":false,
-  "option_audio_error_behaviour":false,
+  "option_audio_error_behaviour":true,
   "option_author":"",
   "option_collision_compatibility":false,
   "option_copy_on_write_enabled":false,

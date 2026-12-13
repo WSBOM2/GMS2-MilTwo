@@ -7,7 +7,7 @@ global.musicFade = 1
 function scr_soundeffect(_sfx, _pitch = 1, _loop = false)
 {
 	var _id = -4
-	if audio_exists(_sfx)
+	if _sfx >= 0
 	{
 		var _id = audio_play_sound(_sfx, 1, _loop)
 		audio_sound_pitch(_id, _pitch)
