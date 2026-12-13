@@ -10,7 +10,7 @@
   "compression":1,
   "compressionQuality":1,
   "conversionMode":1,
-  "duration":29.38195,
+  "duration":45.259274,
   "exportDir":"",
   "name":"mu_setup",
   "parent":{

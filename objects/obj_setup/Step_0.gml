@@ -79,7 +79,7 @@ else if state == 7
 	}
 	
 	var _oldtime = time
-	time = audio_sound_get_track_position(global.music) * (118 / 60)
+	time = audio_sound_get_track_position(global.music) * (169.689 / 60)
 	if floor(time/8) != floor(_oldtime/8)
 	{
 		bgpickseltrans = 1

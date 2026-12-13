@@ -4,17 +4,12 @@ global.musicOld = -4
 global.musicMult = -4
 global.musicMultOld = -4
 global.musicFade = 1
-function scr_soundeffect(_sfx, _pitch = 1, _loop = false)
+function scr_soundeffect(_sfx, _pitch = 1, _loop = 0)
 {
-	var _id = -4
-	if _sfx >= 0
-	{
-		var _id = audio_play_sound(_sfx, 1, _loop)
-		audio_sound_pitch(_id, _pitch)
-	}
-	return _id
+	show_debug_message($"{_sfx} {_pitch} {_loop}")
+	return _sfx >= 0 ? audio_play_sound(_sfx, 1, _loop, , , _pitch) : -4
 }
-function scr_music(_sfx, fadein = false, _savepos = false)
+function scr_music(_sfx, fadein = 0, _savepos = 0)
 {
 	global.musicFade = 1
 	var _pos = 0

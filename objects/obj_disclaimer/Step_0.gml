@@ -30,6 +30,9 @@ else
 				instance_destroy()
 		}
 		else
+		{
 			instance_create(0,0,obj_setup)
+			instance_destroy()
+		}
 	}
 }
