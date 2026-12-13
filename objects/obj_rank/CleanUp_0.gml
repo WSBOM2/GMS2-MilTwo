@@ -1,0 +1,4 @@
+if surface_exists(rankSurf)
+	surface_free(rankSurf)
+fmod_studio_event_instance_stop(music, FMOD_STUDIO_STOP_MODE.IMMEDIATE)
+fmod_studio_event_instance_release(music)

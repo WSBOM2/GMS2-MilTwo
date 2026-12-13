@@ -1,0 +1,49 @@
+function scr_player_freefallland()
+{
+    image_speed = 0.35;
+    vsp = 0;
+    hsp = 0;
+    movespeed = 0;
+    
+    if (animation_end())
+    {
+		if character == chars.bacon_redem && pky_jump
+		{
+			var move = pky_right + pky_left
+			vsp = -15
+			//FMODevent_oneshot("event:/Sfx/Player/Bacontu/airbump", x, y)
+			jumpstop = false 
+			sprite_index = spr_player2_buzzsaw
+			image_index = 0
+			image_index = 0 
+			state = scr_player_dropdashstart
+			if move != 0
+				xscale = move
+			movespeed = move * 13
+			hsp = move * 13
+			exit
+		}
+		
+        if (sprite_index == sprites.hitceiling)
+        {
+            state = scr_player_jump;
+            sprite_index = sprites.spinout;
+            vsp = 2;
+        }
+        
+        if (sprite_index == sprites.groundpoundland || sprite_index == sprites.divebombland)
+        {
+            state = scr_player_normal;
+            image_index = 0;
+            sprite_index = sprites.land;
+        }
+        
+        if (sprite_index == sprites.piledriverend)
+        {
+            state = scr_player_jump;
+            vsp = -8;
+            image_index = 0;
+            sprite_index = sprites.fall;
+        }
+    }
+}

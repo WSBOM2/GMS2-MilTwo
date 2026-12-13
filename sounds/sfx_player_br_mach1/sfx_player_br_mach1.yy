@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sfx_player_br_mach1",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":1,
+  "duration":6.4864855,
+  "exportDir":"",
+  "name":"sfx_player_br_mach1",
+  "parent":{
+    "name":"baconRedem",
+    "path":"folders/Sounds/SFX/Charactes/baconRedem.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_player_br_mach1.wav",
+  "volume":1.0,
+}

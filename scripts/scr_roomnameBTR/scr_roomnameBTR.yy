@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_roomnameBTR",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_roomnameBTR",
+  "parent":{
+    "name":"BTR",
+    "path":"folders/Scripts/hudstuff/BTR.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"mu_setup",
+  "audioGroupId":{
+    "name":"ag_music",
+    "path":"audiogroups/ag_music",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":1,
+  "compressionQuality":1,
+  "conversionMode":1,
+  "duration":29.38195,
+  "exportDir":"",
+  "name":"mu_setup",
+  "parent":{
+    "name":"OOBE Setup",
+    "path":"folders/!MISC/OOBE Setup.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mu_setup.ogg",
+  "volume":0.75,
+}

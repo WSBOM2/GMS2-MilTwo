@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_pauseSRB2",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_pauseSRB2",
+  "parent":{
+    "name":"SRB2",
+    "path":"folders/Scripts/hudstuff/SRB2.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

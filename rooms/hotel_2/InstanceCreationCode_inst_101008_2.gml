@@ -1,0 +1,1 @@
+text = string_dict("dialogue_uncleflo_hotel_2_2")

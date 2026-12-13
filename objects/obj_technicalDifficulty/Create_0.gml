@@ -1,0 +1,11 @@
+depth = obj_handlerGameUI.depth - 25;
+alarm[1] = 1
+func = -4
+tim = 90
+playsfx = true
+staticIndex = 0;
+showStatic = true;
+showTechnical = false;
+technicalSprite = get_baconera(spr_technicalDifficulty, obj_player.character)
+technicalIndex = irandom_range(0, sprite_get_number(technicalSprite)-1);
+technicalBackground = bg_technicalDifficulty

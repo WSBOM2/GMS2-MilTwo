@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sfx_setupMillyLand",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":1,
+  "compressionQuality":0,
+  "conversionMode":1,
+  "duration":0.48761904,
+  "exportDir":"",
+  "name":"sfx_setupMillyLand",
+  "parent":{
+    "name":"OOBE Setup",
+    "path":"folders/!MISC/OOBE Setup.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_setupMillyLand.mp3",
+  "volume":0.85,
+}

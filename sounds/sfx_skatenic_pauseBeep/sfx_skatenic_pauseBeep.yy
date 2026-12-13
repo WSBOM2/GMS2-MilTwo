@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sfx_skatenic_pauseBeep",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":0,
+  "channelFormat":1,
+  "compression":0,
+  "compressionQuality":0,
+  "conversionMode":0,
+  "duration":0.034263037,
+  "exportDir":"",
+  "name":"sfx_skatenic_pauseBeep",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/!MISC/Skatenic (Skateboard Sonic)/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_skatenic_pauseBeep.wav",
+  "volume":1.0,
+}

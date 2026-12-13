@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sfx_player_br_machturn",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":1,
+  "compressionQuality":0,
+  "conversionMode":1,
+  "duration":1.6492743,
+  "exportDir":"",
+  "name":"sfx_player_br_machturn",
+  "parent":{
+    "name":"baconRedem",
+    "path":"folders/Sounds/SFX/Charactes/baconRedem.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_player_br_machturn.wav",
+  "volume":1.0,
+}

@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sfx_baldi_intro",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":1,
+  "compressionQuality":0,
+  "conversionMode":0,
+  "duration":4.9969163,
+  "exportDir":"",
+  "name":"sfx_baldi_intro",
+  "parent":{
+    "name":"Baldi",
+    "path":"folders/!MISC/Baldi.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_baldi_intro.wav",
+  "volume":1.0,
+}

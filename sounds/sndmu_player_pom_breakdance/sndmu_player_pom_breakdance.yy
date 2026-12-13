@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sndmu_player_pom_breakdance",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":1,
+  "compressionQuality":1,
+  "conversionMode":1,
+  "duration":25.09805,
+  "exportDir":"",
+  "name":"sndmu_player_pom_breakdance",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sndmu_player_pom_breakdance.wav",
+  "volume":1.0,
+}

@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sfx_skatenic_mach2",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":1,
+  "duration":3.1608164,
+  "exportDir":"",
+  "name":"sfx_skatenic_mach2",
+  "parent":{
+    "name":"Player",
+    "path":"folders/!MISC/Skatenic (Skateboard Sonic)/Sounds/Player.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_skatenic_mach2.wav",
+  "volume":1.0,
+}

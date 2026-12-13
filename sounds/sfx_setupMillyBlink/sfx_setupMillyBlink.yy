@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sfx_setupMillyBlink",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":1,
+  "compressionQuality":0,
+  "conversionMode":1,
+  "duration":0.67340136,
+  "exportDir":"",
+  "name":"sfx_setupMillyBlink",
+  "parent":{
+    "name":"OOBE Setup",
+    "path":"folders/!MISC/OOBE Setup.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_setupMillyBlink.mp3",
+  "volume":0.85,
+}

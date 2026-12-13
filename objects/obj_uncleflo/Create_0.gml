@@ -1,0 +1,17 @@
+active = 0;
+image_speed = 1;
+spr_idle = spr_floidle;
+spr_talk = spr_flotalk;
+borderX = 32 + wave(-2, 2, 4, 0);
+borderY = -160;
+borderscaleYmult = 1;
+borderVsp = 0;
+borderpart = 0;
+textOld = -4
+boxart = spr_flobox
+text = string_dict("dialogue_uncleflo")
+panicChanged = false
+depth = 10;
+surf = -4
+snd_voicestr = "event:/Sfx/General/Hub/Granny/granny";
+snd_voice = -4;
