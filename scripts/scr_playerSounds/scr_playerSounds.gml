@@ -143,7 +143,8 @@ function plrsnds_event(condition, event, state = -1, loop = true)
 						audio_stop_sound(_snd[j])
 					else if !audio_is_playing(global.plrsnds_gmsndact[? event][j])
 						global.plrsnds_gmsndact[? event][j] = scr_soundeffect(_snd[j], 1, loop)
-					audio_sound_gain(global.plrsnds_gmsndact[? event][j], global.SfxVolume * 1.5 * audio_sound_get_gain(_snd[state]), 0)
+					if audio_is_playing(global.plrsnds_gmsndact[? event][j])
+						audio_sound_gain(global.plrsnds_gmsndact[? event][j], global.SfxVolume * 1.5 * audio_sound_get_gain(_snd[state]), 0)
 				}
 		        //FMODSet3dPos(event, x, y);
 		    }
@@ -161,7 +162,8 @@ function plrsnds_event(condition, event, state = -1, loop = true)
 		    {
 				if !audio_is_playing(global.plrsnds_gmsndact[? event])
 					global.plrsnds_gmsndact[? event] = scr_soundeffect(_snd, 1, loop)
-				audio_sound_gain(global.plrsnds_gmsndact[? event], global.SfxVolume * 3 * audio_sound_get_gain(_snd), 0)
+				if audio_is_playing(global.plrsnds_gmsndact[? event])
+					audio_sound_gain(global.plrsnds_gmsndact[? event], global.SfxVolume * 3 * audio_sound_get_gain(_snd), 0)
 		    }
 		    else if audio_is_playing(global.plrsnds_gmsndact[? event])
 				audio_stop_sound(global.plrsnds_gmsndact[? event])

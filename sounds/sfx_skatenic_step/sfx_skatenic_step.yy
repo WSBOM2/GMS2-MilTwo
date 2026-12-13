@@ -10,7 +10,7 @@
   "compression":1,
   "compressionQuality":0,
   "conversionMode":1,
-  "duration":0.1320635,
+  "duration":0.0,
   "exportDir":"",
   "name":"sfx_skatenic_step",
   "parent":{

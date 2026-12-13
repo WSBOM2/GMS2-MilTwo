@@ -38,7 +38,7 @@ function xdata_write(_sec, _key, _val, _type = -4)
 {
 	if ___tmpxdatafile == -4 exit
     if !ds_map_exists(___tmpxdatainf, _sec) ds_map_add(___tmpxdatainf, _sec, ds_map_create())
-	var _ogval = xdata_read(_sec, _key, _val)
+	var _ogval = xdata_read(_sec, _key, _val == "" ? 0 : "")
 	if _type == -4 && is_int32(_val)
 		_type = XData_Type.INT
 	if _type == -4 && is_bool(_val)

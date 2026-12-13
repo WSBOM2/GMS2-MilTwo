@@ -90,3 +90,9 @@ array_push(items, _t)
 _t = new menunew_item(17,"disc")
 _t.link = 2
 array_push(items, _t)
+
+if GM_build_type == "run"
+{
+	file = 0
+	state = "select"
+}
