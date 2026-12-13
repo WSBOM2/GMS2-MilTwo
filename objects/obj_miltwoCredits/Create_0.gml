@@ -1,3 +1,4 @@
+/*
 miltwocredits_credits = json_parse(loadString("data/misc/miltwo_credits.json"))
 for (var i = 0 i < array_length(miltwocredits_credits); i++)
 {
