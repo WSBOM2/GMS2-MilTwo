@@ -119,7 +119,7 @@ function scr_player_hauling()
             sprite_index = sprites.swingadingend;
         else
 		{
-			var _s = [sprites.finisher1, sprites.finisher2, sprites.finisher3, sprites.finisher4]
+			var _s = [sprites.finisher1, sprites.finisher2, sprites.finisher3]
             for (var i = array_length(_s) - 1; i >= 0; i--)
 			{
 				if _s[i] < 0

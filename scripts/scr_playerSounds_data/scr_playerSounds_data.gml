@@ -2,11 +2,6 @@ function scr_playerSounds_data()
 {
 	switch character
 	{
-		case chars.valenta:
-			//sfx.step = sfx_valentia_step
-			//sfx.jump = sfx_valentia_jump
-			//sfx.taunt = sfx_valentia_taunt
-		break
 		case chars.milton:
 			sfx.voice_ok = [sfx_playerT_idle1, sfx_playerT_idle2, sfx_playerT_idle3, sfx_playerT_idle4]
 			sfx.voice_laugh = [sfx_playerT_happy1, sfx_playerT_happy2, sfx_playerT_happy3, sfx_playerT_happy4]

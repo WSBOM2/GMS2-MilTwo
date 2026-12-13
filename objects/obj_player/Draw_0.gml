@@ -1,4 +1,4 @@
-var realInfo = playerUtil_realSpr(), _new = character == chars.valenta || character == chars.milton || character == chars.skatenic || isMildred || character == chars.soda
+var realInfo = playerUtil_realSpr(), _new = character == chars.milton || character == chars.skatenic || isMildred || character == chars.soda
 
 if (super)
 {

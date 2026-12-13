@@ -229,8 +229,7 @@ function scr_player_normal()
     
     if (pky_run && !place_meeting(x + xscale, y, obj_solid))
     {
-		if character != chars.valenta
-			create_particleStatic(spr_grabcloud, x, y, xscale, 1);
+		create_particleStatic(spr_grabcloud, x, y, xscale, 1);
         if (movespeed < 6)
             movespeed = 6;
         sprite_index = sprites.mach1;

@@ -22,7 +22,6 @@ enum chars
 	skatenic,
 	
 	//era fucks
-	valenta,
 	bacon_twist,
 	bacon_redem,
 	bacon_dream,
@@ -37,7 +36,6 @@ var _ex = [
 	["milton", "M"],
 	["skatenic", "S"],
 	
-	["playerV", "V"],
 	["player3", "B3"],
 	["player2", "B2"],
 	["player1", "B1"],

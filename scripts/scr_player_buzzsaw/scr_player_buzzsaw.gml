@@ -1,11 +1,5 @@
 function scr_player_buzzsaw()
 {
-	if character == chars.valenta
-	{
-		scr_playerV_buzzsaw()
-		exit
-	}
-	
     image_speed = 0.7;
     hsp = movespeed * xscale;
     

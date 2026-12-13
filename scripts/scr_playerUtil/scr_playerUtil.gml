@@ -199,17 +199,7 @@ function doGrab()
                     vsp = -17;
                 else
                     vsp = -12;
-                
-                if character == chars.valenta
-				{
-					vsp = -16
-					if state == scr_player_mach3 || sprite_index == sprites.longjump || sprite_index == sprites.longjumpend
-						sprite_index = spr_playerV_mach_uppercut
-					else
-						sprite_index = sprites.uppercut
-				}
-                else
-                    sprite_index = sprites.uppercut;
+                sprite_index = sprites.uppercut;
                 image_index = 0;
 				state = scr_player_uppercut;
                 create_particleStatic(spr_jumpeffect, x, y, 1, 1);
@@ -340,10 +330,8 @@ function get_baconera(arg0, arg1, notexists_returnnone = false)
 	if ds_map_exists(global.__baconera_cache, _key)
 		return global.__baconera_cache[? _key]
 	var _asset = sprite_get_name(arg0), _spr = arg0, _result = arg0
-	if string_starts_with(_asset, "spr_player3") // for escape animations, i hate everything
+	if string_starts_with(_asset, "spr_player3") // for finisher / escape animations, hacky!
 		_spr = asset_get_index(string_replace(_asset, "spr_player3", "spr_" + global.PlayerCharacters[arg1].ps))
-	else if string_starts_with(_asset, "spr_playerV") // for finisher, i hate everything
-		_spr = asset_get_index(string_replace(_asset, "spr_playerV", "spr_" + global.PlayerCharacters[arg1].ps))
 	else if string_starts_with(_asset, "spr_player")
 		_spr = asset_get_index(string_replace(_asset, "spr_player", "spr_" + global.PlayerCharacters[arg1].ps))
 	else
@@ -449,8 +437,7 @@ function playerUtil_spr(_e)
 	st.player.idleanim5 = get_baconera(spr_player_idleanim5, _e, 1);
 	st.player.finisher1 = get_baconera(spr_player_finisher1, _e); // but not this one since fuck you
 	st.player.finisher2 = get_baconera(spr_player_finisher2, _e, 1);
-	st.player.finisher3 = get_baconera(spr_playerV_finisher3, _e, 1);
-	st.player.finisher4 = get_baconera(spr_playerV_finisher4, _e, 1);
+	st.player.finisher3 = get_baconera(spr_player3_finisher3, _e, 1);
 	
 	//misc
 	st.player.collect1 = get_baconera(spr_collect1, _e)
