@@ -81,5 +81,5 @@ function scr_pauseWSB()
 	    y = lerp(y, other.active ? (344 + wave(0, 3, 4, 60)) : (540 + 264), other.active ? 0.1 : 0.2)
 	    smokeIndex += 0.1
 	}
-	graphBorderSize = lerp(graphBorderSize, active + 1, 0.15)
+	graphBorderSize = lerp(graphBorderSize, 2-active, 0.15)
 }
