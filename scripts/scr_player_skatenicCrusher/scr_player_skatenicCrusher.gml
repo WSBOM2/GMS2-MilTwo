@@ -12,14 +12,8 @@ function scr_player_skatenicCrusher()
         movespeed = 0
     if vsp > 5 && vsp < 20
         vsp += 1.5
-	if vsp > 12
+    if animation_end()
         sprite_index = spr_skatenic_crusher
-    else
-    {
-        sprite_index = spr_player1_umbrellaStart
-        if animation_end()
-            image_index = 8
-    }
 	
 	if slapBuffer > 0
 	{
@@ -51,7 +45,8 @@ function scr_player_skatenicCrusher()
 		if (scr_slope(x, y + 1) && sprite_index != sprites.piledriver)
         {
             var slope = instance_place(x, y + 1, obj_slope);
-            xscale = -sign(slope.image_xscale);
+			if slope
+				xscale = -sign(slope.image_xscale);
             movespeed = 12;
             state = scr_player_tumble;
             sprite_index = sprites.rolling;
@@ -59,7 +54,7 @@ function scr_player_skatenicCrusher()
         }
 		else
 		{
-	        sprite_index = sprites.groundpoundland
+	        sprite_index = spr_skatenic_crusherend
 	        image_index = 0
 	        vsp = 0
 	        hsp = 0

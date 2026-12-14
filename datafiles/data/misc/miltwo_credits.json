@@ -11,9 +11,6 @@
     "spr_player0_groundpound",
     "spr_player0_groundpoundbump",
     "spr_player0_groundpoundland",
-    "spr_playersoda_idle",
-    "spr_tv_soda",
-    "spr_dressermenu_palgridSODA",
     "spr_dressermenu_palgrid",
     "spr_dressermenu_palgridPOM",
     "spr_dressermenu_palgridB0",
@@ -146,7 +143,8 @@
     "volunteered artist",
 
     "spr_skatenic_groundpoundstart", "spr_skatenic_groundpound", "spr_skatenic_groundpoundland",
-    "spr_skatenic_superjumpprepstart", "spr_skatenic_superjumpprep", "spr_skatenic_superjumpprepwalk"
+    "spr_skatenic_superjumpprepstart", "spr_skatenic_superjumpprep", "spr_skatenic_superjumpprepwalk",
+    "spr_skatenic_crusherstart"
   ],
   [
     "CharlieIssigma83838",
@@ -171,7 +169,7 @@
     "Snico_The_Stickhog",
     "volunteered artist",
 
-    "spr_skatenic_crusher"
+    "spr_skatenic_crusher", "spr_skatenic_crusherend"
   ],
   [
     "Bobbers6921",

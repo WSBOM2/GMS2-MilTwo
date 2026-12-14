@@ -1,9 +1,6 @@
 event = "event:/Music/General/escape"
 state = 2
 
-event = mu_sodalap1
-state = 0
-
 if is_string(event)
 {
 	inst = FMODcreate_event(event)

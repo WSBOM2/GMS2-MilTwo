@@ -19,7 +19,7 @@ if !active
 		with obj_handlerGameUI tv_anim(sprites.happy, 180)
 		with obj_player
 		{
-		    if character == chars.soda || (irandom(100) <= 25)
+		    if irandom(100) <= 25
 				plrsnds_play(sfx.voice_laugh,x,y)
 		}
 	}

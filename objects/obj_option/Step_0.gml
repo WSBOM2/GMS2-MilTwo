@@ -77,82 +77,97 @@ if _do
 	            if !changingBind
 	            {
 	                if mky_jump2
+					{
 	                    changingBind = true
+						changingBindTimeout = 60*5
+					}
 	                else if mky_taunt2
 	                    array_set(variable_struct_get(global.inputMap, q.key), 1, [])
 	            }
 				else
 				{
-					var _dz = global.gamepadDeadzones.general, _arr = ["L", "R", "U", "D"], _arr2 = [gp_axislh, gp_axislv, gp_axisrh, gp_axislv]
-					for (var i = 0; i < array_length(_arr2); i++)
+					changingBindTimeout--
+					if changingBindTimeout <= 0
 					{
-						var _v = gamepad_axis_value(global.gamepadCurrent, _arr2[i])
-						var _a = abs(_v), _s = sign(_v)
-						if _s != 0 && _a > _dz
-						{
-							
-						}
+						changingBind = false
 					}
-					if (gamepad_axis_value(global.gamepadCurrent, gp_axislh) < -global.gamepadDeadzones.general)
-		            {
-		                array_push(variable_struct_get(global.inputMap, q.key), "joyLL");
-		                changingBind = false;
-		                q.func();
-		            }
-		            else if (gamepad_axis_value(global.gamepadCurrent, gp_axislh) > global.gamepadDeadzones.general)
-		            {
-		                array_push(variable_struct_get(global.inputMap, q.key), "joyLR");
-		                changingBind = false;
-		                q.func();
-		            }
-		            else if (gamepad_axis_value(global.gamepadCurrent, gp_axislv) < -global.gamepadDeadzones.general)
-		            {
-		                array_push(variable_struct_get(global.inputMap, q.key), "joyLU");
-		                changingBind = false;
-		                q.func();
-		            }
-		            else if (gamepad_axis_value(global.gamepadCurrent, gp_axislv) > global.gamepadDeadzones.general)
-		            {
-		                array_push(variable_struct_get(global.inputMap, q.key), "joyLD");
-		                changingBind = false;
-		                q.func();
-		            }
-		            else if (gamepad_axis_value(global.gamepadCurrent, gp_axisrh) < -global.gamepadDeadzones.general)
-		            {
-		                array_push(variable_struct_get(global.inputMap, q.key), "joyRL");
-		                changingBind = false;
-		                q.func();
-		            }
-		            else if (gamepad_axis_value(global.gamepadCurrent, gp_axisrh) > global.gamepadDeadzones.general)
-		            {
-		                array_push(variable_struct_get(global.inputMap, q.key), "joyRR");
-		                changingBind = false;
-		                q.func();
-		            }
-		            else if (gamepad_axis_value(global.gamepadCurrent, gp_axisrv) < -global.gamepadDeadzones.general)
-		            {
-		                array_push(variable_struct_get(global.inputMap, q.key), "joyRU");
-		                changingBind = false;
-		                q.func();
-		            }
-		            else if (gamepad_axis_value(global.gamepadCurrent, gp_axisrv) > global.gamepadDeadzones.general)
-		            {
-		                array_push(variable_struct_get(global.inputMap, q.key), "joyRD");
-		                changingBind = false;
-		                q.func();
-		            }
 					else
 					{
-						_arr = [gp_face1, gp_face2, gp_face3, gp_face4, gp_shoulderlb, gp_shoulderl, gp_shoulderrb, gp_shoulderr, gp_padu, gp_padd, gp_padl, gp_padr, gp_stickl, gp_stickr, gp_select, gp_start]
-						for (var i = 0; i < array_length(_arr); i++)
+						//FORGOT TO CODE THIS YOU FUCKING IDIOT FUCK YOU
+						//
+						var _dz = global.gamepadDeadzones.general, _arr = ["L", "R", "U", "D"], _arr2 = [gp_axislh, gp_axislv, gp_axisrh, gp_axislv]
+						for (var i = 0; i < array_length(_arr2); i++)
 						{
-							if gamepad_button_check_pressed(global.gamepadCurrent, _arr[i])
-				            {
-				                array_push(variable_struct_get(global.inputMap, q.key), _arr[i])
-				                changingBind = false
-				                q.func()
-								break
-				            }
+							var _v = gamepad_axis_value(global.gamepadCurrent, _arr2[i])
+							var _a = abs(_v), _s = sign(_v)
+							if _s != 0 && _a > _dz
+							{
+							
+							}
+						}
+						
+						
+						if (gamepad_axis_value(global.gamepadCurrent, gp_axislh) < -global.gamepadDeadzones.general)
+			            {
+			                array_push(variable_struct_get(global.inputMap, q.key), "joyLL");
+			                changingBind = false;
+			                q.func();
+			            }
+			            else if (gamepad_axis_value(global.gamepadCurrent, gp_axislh) > global.gamepadDeadzones.general)
+			            {
+			                array_push(variable_struct_get(global.inputMap, q.key), "joyLR");
+			                changingBind = false;
+			                q.func();
+			            }
+			            else if (gamepad_axis_value(global.gamepadCurrent, gp_axislv) < -global.gamepadDeadzones.general)
+			            {
+			                array_push(variable_struct_get(global.inputMap, q.key), "joyLU");
+			                changingBind = false;
+			                q.func();
+			            }
+			            else if (gamepad_axis_value(global.gamepadCurrent, gp_axislv) > global.gamepadDeadzones.general)
+			            {
+			                array_push(variable_struct_get(global.inputMap, q.key), "joyLD");
+			                changingBind = false;
+			                q.func();
+			            }
+			            else if (gamepad_axis_value(global.gamepadCurrent, gp_axisrh) < -global.gamepadDeadzones.general)
+			            {
+			                array_push(variable_struct_get(global.inputMap, q.key), "joyRL");
+			                changingBind = false;
+			                q.func();
+			            }
+			            else if (gamepad_axis_value(global.gamepadCurrent, gp_axisrh) > global.gamepadDeadzones.general)
+			            {
+			                array_push(variable_struct_get(global.inputMap, q.key), "joyRR");
+			                changingBind = false;
+			                q.func();
+			            }
+			            else if (gamepad_axis_value(global.gamepadCurrent, gp_axisrv) < -global.gamepadDeadzones.general)
+			            {
+			                array_push(variable_struct_get(global.inputMap, q.key), "joyRU");
+			                changingBind = false;
+			                q.func();
+			            }
+			            else if (gamepad_axis_value(global.gamepadCurrent, gp_axisrv) > global.gamepadDeadzones.general)
+			            {
+			                array_push(variable_struct_get(global.inputMap, q.key), "joyRD");
+			                changingBind = false;
+			                q.func();
+			            }
+						else
+						{
+							_arr = [gp_face1, gp_face2, gp_face3, gp_face4, gp_shoulderlb, gp_shoulderl, gp_shoulderrb, gp_shoulderr, gp_padu, gp_padd, gp_padl, gp_padr, gp_stickl, gp_stickr, gp_select, gp_start]
+							for (var i = 0; i < array_length(_arr); i++)
+							{
+								if gamepad_button_check_pressed(global.gamepadCurrent, _arr[i])
+					            {
+					                array_push(variable_struct_get(global.inputMap, q.key), _arr[i])
+					                changingBind = false
+					                q.func()
+									break
+					            }
+							}
 						}
 					}
 				}
@@ -167,19 +182,28 @@ if _do
 	            if !changingBind
 	            {
 	                if mky_jump2
+					{
 	                    changingBind = true
+						changingBindTimeout = 60*5
+					}
 	                else if mky_taunt2
 	                    variable_struct_set(global.inputMap, q.key, [])
 	            }
-	            else if keyboard_check_pressed(vk_anykey)
-	            {
-	                draw_set_font(global.npcfont)
-	                if !array_contains(variable_struct_get(global.inputMap, q.key), keyboard_key) && (string_width(string_upper(chr(keyboard_key))) > 0 || keyboard_key == vk_up || keyboard_key == vk_down || keyboard_key == vk_left || keyboard_key == vk_right || keyboard_key == vk_escape || keyboard_key == vk_shift || keyboard_key == vk_space || keyboard_key == vk_control)
-	                {
-	                    array_push(variable_struct_get(global.inputMap, q.key), keyboard_key)
-	                    changingBind = false
-	                }
-	            }
+	            else
+				{
+					changingBindTimeout--
+					if changingBindTimeout <= 0
+						changingBind = false
+					else if keyboard_check_pressed(vk_anykey)
+		            {
+		                draw_set_font(global.npcfont)
+		                if !array_contains(variable_struct_get(global.inputMap, q.key), keyboard_key) && (string_width(string_upper(chr(keyboard_key))) > 0 || keyboard_key == vk_up || keyboard_key == vk_down || keyboard_key == vk_left || keyboard_key == vk_right || keyboard_key == vk_escape || keyboard_key == vk_shift || keyboard_key == vk_space || keyboard_key == vk_control)
+		                {
+		                    array_push(variable_struct_get(global.inputMap, q.key), keyboard_key)
+		                    changingBind = false
+		                }
+		            }
+				}
 	        }
 	    }
 	}

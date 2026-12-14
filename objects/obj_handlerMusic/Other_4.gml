@@ -5,7 +5,6 @@ var _char = instance_exists(obj_player) ? obj_player.character : -4
 var _arr = [
 	[mu_hub_extra, room == hotel_extra],
 	[mu_hub_dev, room == hotel_2763],
-	[mu_hub_miltwodancer, room == rm_miltwodancer],
 	
 	[mu_crashoutcity, room == crashoutcity_1],
 	[mu_dreambottom, room == dreambottom_1],
@@ -26,7 +25,8 @@ var _arr = [
 	[mu_bossbacon, room == boss_bacon]
 ]
 
-if !global.escapeActive
+var _noplay = !global.escapeActive || global.prophuntmode.active
+if _noplay
 {
 	for (var i = 0; i < array_length(_arr); i++)
 	{
@@ -42,12 +42,10 @@ if !global.escapeActive
 		}
 	}
 }
-
 if (ds_map_exists(musicDetails, room))
 {
-    var _map = ds_map_find_value(musicDetails, room);
-    
-    if (music.regular != _map.music && !global.escapeActive)
+    var _map = ds_map_find_value(musicDetails, room)
+    if (music.regular != _map.music && _noplay)
     {
 		scr_music(-4, true)
         if (musicInst != -4)

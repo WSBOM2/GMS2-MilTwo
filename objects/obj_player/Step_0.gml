@@ -124,8 +124,6 @@ if !hitstun.is
         }
     }
 	
-    if character == chars.soda
-		sfx.voice_laugh = asset_get_index($"sfx_playersoda{playerUtil_realSpr()[1]}")
 	if character == chars.bacon_dream
 	{
 	    switch (state)
@@ -165,7 +163,7 @@ if !hitstun.is
 	                vsp = -17;
 					plrsnds_play(sfx.jump, x, y);
 					FMODevent_oneshot("event:/Sfx/Player/slip", x, y);
-	                sprite_index = spr_player1_umbrellaStart;
+	                sprite_index = spr_skatenic_crusherstart
 	                image_index = 0;
 	            }
 				break

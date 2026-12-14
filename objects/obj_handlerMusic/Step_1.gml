@@ -38,7 +38,6 @@ else
 	    {
 			var _arr = [
 				[chars.milton, mu_miltonlap2],
-				[chars.soda, mu_sodalap2],
 				
 				[chars.bacon_crash, mu_baconcrashlap2],
 				[chars.bacon_dream, mu_bacondreamlap2],
@@ -74,8 +73,6 @@ else
 		else
 		{
 			var _arr = [
-				[chars.soda, mu_sodalap1],
-				
 				[chars.bacon_crash, mu_baconcrashlap1],
 				[chars.bacon_dream, mu_bacondreamlap1],
 				[chars.bacon_redem, mu_baconredemlap1],

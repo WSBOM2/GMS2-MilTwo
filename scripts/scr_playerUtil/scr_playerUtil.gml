@@ -342,8 +342,7 @@ function playerUtil_realSpr()
 {
 	with obj_player
 	{
-		var sprReal = character == chars.soda ? spr_playersoda_idle : sprite_index
-		var imgReal = character == chars.soda ? clamp(palIndex-1,0,sprite_get_number(spr_playersoda_idle)-1) : image_index
+		var sprReal = sprite_index, imgReal = image_index
 		if character == chars.preoutman
 		{
 			if string_starts_with(sprite_get_name(sprite_index), "spr_preoutman_")

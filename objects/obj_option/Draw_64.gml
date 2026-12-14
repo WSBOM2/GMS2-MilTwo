@@ -100,24 +100,23 @@ switch (m.anchor)
         draw_set_halign(fa_left);
         draw_text(59, 540 - 192 - 6, "F1");
         draw_set_colour(c_white);
-        draw_set_font(global.bigfont);
+        draw_set_font(global.creditsfont);
         draw_textEX(64, 540 - 128, string_dict("option_add_bind"));
         draw_text(128, 540 - 192, string_dict("option_reset_binds"));
         draw_textEX(64, 540 - 64, string_dict("option_clear_binds"));
-        
         for (var i = 0; i < _length; i++)
         {
             draw_set_font(global.bigfont);
             var _col = (selected == i) ? 16777215 : 8421504;
             draw_set_colour(_col);
             var q = opt[i];
+			draw_set_halign(fa_left)
             
             switch (q.type)
             {
                 case optionstype.element_button:
                     var xx = 960 / 5;
                     var yy = 16 + m.ypad;
-                    draw_set_halign(fa_left);
                     draw_textEX(xx, yy + (m.ypad * i), string_dict(q.name));
                     break;
                 
@@ -128,15 +127,9 @@ switch (m.anchor)
                     keyscroll = lerp(keyscroll, 48 * (selected - 1), 0.02);
                     
                     if (!is_string(q.iconIndex))
-                    {
                         draw_sprite_ext(spr_controlicons, q.iconIndex, xx, yy + (m.ypad * i), 1, 1, 0, _col, 1);
-                    }
                     else
-                    {
-                        draw_set_font(global.bigfont);
-                        draw_set_halign(fa_left);
                         draw_textEX(xx - 16, yy + (m.ypad * i), q.iconIndex);
-                    }
                     
                     draw_set_halign(fa_right);
                     
@@ -302,13 +295,11 @@ draw_set_colour(c_white);
 if (changingBind)
 {
     draw_set_alpha(0.5);
-    draw_set_colour(c_black);
-    draw_rectangle(0, 0, 960, 540, false);
+    draw_rectangle_colour(0, 0, 960, 540, 0,0,0,0, false);
     draw_set_alpha(1);
-    draw_set_colour(c_white);
     draw_set_font(global.bigfont);
     draw_set_halign(fa_center);
-    draw_textEX(960 / 2, 540 / 2, "PRESS ANY KEY");
+    draw_textEX(960 / 2, 540 / 2, $"Press any input to bind!#{ceil(changingBindTimeout/60)}");
 }
 
 if desc_alpha > 0

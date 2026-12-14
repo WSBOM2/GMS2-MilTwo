@@ -5,6 +5,7 @@ selected = 0;
 move = 0;
 backgrounds = [];
 changingBind = false;
+changingBindTimeout = 0
 keyscroll = 0;
 desc_text = ""
 desc_alpha = 0

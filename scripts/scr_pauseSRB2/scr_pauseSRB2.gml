@@ -18,7 +18,7 @@ function scr_pauseSRB2()
 		
 		draw_rectangle_colour(64,64,64+524,64+108,#000052,#000052,#000052,#000052,false)
 		pal_swap_set(pal_skatenic_font, 2, false)
-		draw_text_transformed(64+16, 64+16, string_dict($"level_{global.level}"), _s, _s, 0)
+		draw_text_transformed(64+16, 64+16, global.level == -4 ? "?" : string_dict($"level_{global.level}"), _s, _s, 0)
 		draw_text_transformed(64+48, 64+64, "TIME:", _s, _s, 0)
 		draw_text_transformed(64+48, 64+80, "SCORE:", _s, _s, 0)
 		shader_reset()

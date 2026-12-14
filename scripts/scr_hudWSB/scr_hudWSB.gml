@@ -370,8 +370,6 @@ function scr_hudWSB_draw()
 			    draw_sprite(_sprites.empty, 0, x, y - offset + _offset2)
 			    if _p > 0
 					shader_reset()
-				if obj_player.character == chars.soda
-					draw_sprite(spr_tv_soda, clamp(obj_player.palIndex-1,0,sprite_get_number(spr_playersoda_idle)-1), x, y - offset + _offset2);
 			}
 		}
 	    offset = approach(offset, (obj_player.x > (room_width - 270) && obj_player.y < 320) ? 400 : 0, 100);

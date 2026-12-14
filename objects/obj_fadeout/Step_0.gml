@@ -3,10 +3,15 @@ if fadein
     image_alpha += accel
     if image_alpha >= 1
     {
-		if room_exists(targetRoom)
+		try {
 			room_goto(targetRoom)
-		else
+		} catch(e) {
 			instance_destroy()
+			if instance_exists(obj_message)
+				instance_destroy(obj_message)
+			with instance_create(0,0,obj_message)
+				text = "Room doesn't exist"
+		}
         fadein = false
     }
 }

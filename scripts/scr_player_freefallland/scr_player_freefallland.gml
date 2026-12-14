@@ -23,24 +23,21 @@ function scr_player_freefallland()
 			hsp = move * 13
 			exit
 		}
-		
-        if (sprite_index == sprites.hitceiling)
+		else if (sprite_index == sprites.hitceiling)
         {
             state = scr_player_jump;
             sprite_index = sprites.spinout;
             vsp = 2;
 			exit
         }
-        
-        if (sprite_index == sprites.groundpoundland || sprite_index == sprites.divebombland)
+        else if (sprite_index == sprites.groundpoundland || sprite_index == sprites.divebombland || sprite_index == spr_skatenic_crusherend)
         {
             state = scr_player_normal;
             image_index = 0;
             sprite_index = sprites.land;
 			exit
         }
-        
-        if (sprite_index == sprites.piledriverend)
+        else if (sprite_index == sprites.piledriverend)
         {
             state = scr_player_jump;
             vsp = -8;

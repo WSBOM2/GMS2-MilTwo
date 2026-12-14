@@ -1,4 +1,4 @@
-isMildred = character == chars.mildred || character == chars.soda
+isMildred = character == chars.mildred
 
 if (pky_jump2)
     jumpBuffer = 15;

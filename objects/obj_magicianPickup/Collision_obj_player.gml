@@ -3,7 +3,7 @@ global.combo.timer = 60;
 
 with (obj_player)
 {
-	if character == chars.soda || (irandom(100) <= 25)
+	if (irandom(100) <= 25)
 		plrsnds_play(sfx.voice_laugh,x,y);
 }
 

@@ -69,8 +69,6 @@
     {"name":"inst_7726E8F1","path":"rooms/hotel_2763/hotel_2763.yy",},
     {"name":"inst_5513F049","path":"rooms/hotel_2763/hotel_2763.yy",},
     {"name":"inst_7FF80A7A","path":"rooms/hotel_2763/hotel_2763.yy",},
-    {"name":"inst_619F810C","path":"rooms/hotel_2763/hotel_2763.yy",},
-    {"name":"inst_6230A00B","path":"rooms/hotel_2763/hotel_2763.yy",},
     {"name":"inst_1875C9C5","path":"rooms/hotel_2763/hotel_2763.yy",},
     {"name":"inst_6FE54740","path":"rooms/hotel_2763/hotel_2763.yy",},
     {"name":"inst_52FA9634","path":"rooms/hotel_2763/hotel_2763.yy",},
@@ -201,10 +199,6 @@
         {"$GMRInstance":"v4","%Name":"inst_7726E8F1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7726E8F1","objectId":{"name":"obj_slope","path":"objects/obj_slope/obj_slope.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":3.0,"x":1408.0,"y":1536.0,},
         {"$GMRInstance":"v4","%Name":"inst_5513F049","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5513F049","objectId":{"name":"obj_exitgate","path":"objects/obj_exitgate/obj_exitgate.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":3616.0,"y":1280.0,},
         {"$GMRInstance":"v4","%Name":"inst_7FF80A7A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7FF80A7A","objectId":{"name":"obj_doorA","path":"objects/obj_doorA/obj_doorA.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":3680.0,"y":1504.0,},
-        {"$GMRInstance":"v4","%Name":"inst_619F810C","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_619F810C","objectId":{"name":"obj_door","path":"objects/obj_door/obj_door.yy",},"properties":[
-            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_door","path":"objects/obj_door/obj_door.yy",},"propertyId":{"name":"targetRoom","path":"objects/obj_door/obj_door.yy",},"resource":{"name":"rm_miltwodancer","path":"rooms/rm_miltwodancer/rm_miltwodancer.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"rm_miltwodancer",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":3840.0,"y":1440.0,},
-        {"$GMRInstance":"v4","%Name":"inst_6230A00B","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6230A00B","objectId":{"name":"obj_doorF","path":"objects/obj_doorF/obj_doorF.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":3872.0,"y":1504.0,},
       ],"layers":[],"name":"Instances_1","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_2","depth":250,"effectEnabled":true,"effectType":"_filter_colourise","gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_2","properties":[
         {"name":"g_Intensity","type":0,"value":"0.8",},

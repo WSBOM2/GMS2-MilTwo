@@ -61,12 +61,6 @@ function scr_playerSounds_data()
 			sfx.slam = sfx_player_pom_slam
 			sfx.voice_gasp = -4
 		break
-		case chars.soda:
-			sfx.voice_laugh = sfx_playersoda0
-			sfx.voice_hurt = -4
-			sfx.voice_ok = -4
-			sfx.voice_gasp = -4
-		break
 		case chars.skatenic:
 			sfx.step = sfx_skatenic_step
 			sfx.jump = sfx_skatenic_jump

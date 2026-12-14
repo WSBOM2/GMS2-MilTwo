@@ -12,8 +12,8 @@ for (var i = 0; i < array_length(info); i++)
 	}
 	
 	var _str = "made"
-	if _arr[0] > 0 _str = $"{_str} {_arr[0]} music tracks " + (_arr[1] > 0 ? ":" : "")
-	if _arr[1] > 0 _str = $"{_str} {_arr[1]} sprites "
+	if _arr[0] > 0 _str = $"{_str} {_arr[0]} music track" + (_arr[0] > 1 ? "s " : " ") + (_arr[1] > 0 ? ":" : "")
+	if _arr[1] > 0 _str = $"{_str} {_arr[1]} sprite" + (_arr[1] > 1 ? "s " : " ")
 	array_push(extra, _str)
 	
 	var _ico = asset_get_index($"spr_miltwoCredits_{_q[0]}")

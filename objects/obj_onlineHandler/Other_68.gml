@@ -63,26 +63,36 @@ if async_load[? "type"] == network_type_data
 				}
 				else if _mode == 1
 				{
+					var _race = $"race{global.racemode.ran}"
 					global.racemode.active = 1
 					global.racemode.ran = buffer_read(buff, buffer_u8)
 					global.racemode.room = buffer_read(buff, buffer_u16)
 					global.racemode.timer = buffer_read(buff, buffer_f16)
-					with (obj_player)
+					if global.level != _race
 					{
-						if global.level != string("race{0}", global.racemode.ran)
+						with obj_player
 						{
-							generalReset();
-							room_goto(global.racemode.room)
-							targetRoom = global.racemode.room;
-							door = "A";
-							global.level = string("race{0}", global.racemode.ran);
-							backtohubRoom = rm_menu_mainMenu;
-							backtohubX = 0;
-							backtohubY = 0;
-							global.resetRoom = global.racemode.room;
-							instance_destroy(obj_onlineRace)
-							instance_create(0,0,obj_onlineRace)
+							if string_starts_with(room_get_name(room), "hotel_")
+							{
+								if room != hotel_soundtestentrance && room != hotel_soundtest
+								{
+									backtohubRoom = room
+									backtohubX = x
+									backtohubY = y
+								}
+							}
+							
+							generalReset()
+							global.resetRoom = global.racemode.room
+							targetRoom = global.resetRoom
+							door = "A"
+							room_goto(global.resetRoom)
+							global.level = _race
 						}
+							
+						if instance_exists(obj_onlineRace)
+							instance_destroy(obj_onlineRace)
+						instance_create(0,0,obj_onlineRace)
 					}
 				}
 				else
@@ -151,7 +161,7 @@ if async_load[? "type"] == network_type_data
 						palIndex = buffer_read(buff, buffer_u8)
 						
 						var _huntmode = buffer_read(buff, buffer_s8)-4
-						hunter = _huntmode == -4
+						hunter = _huntmode < 0
 						object = _huntmode >= 0 ? _huntmode : -4
 						
 						var flags = buffer_read(buff, buffer_u8)

@@ -29,23 +29,22 @@ var _p = function(_add,ya,_xx,_yy)
 		ya = sin(ya/100)*100
 		if _sc > 0.05
 		{
-			var _f = _s == chars.soda ? clamp(select_pal[_s]-1, 0, sprite_get_width(spr_playersoda_idle)-1) : -1
 			var _t = global.PlayerCharacters[_s].sprites.player.idle
 			if _sc > 0.35
 			{
 				gpu_set_fog(true,merge_colour(c_white,c_aqua,max(0,_sc-1)),0,0)
-				draw_sprite_ext(_t,_f,_xx+_sc,_yy+(ya*onlrp),_sc,_sc*onlrp,0,c_white,1)
-				draw_sprite_ext(_t,_f,_xx-_sc,_yy+(ya*onlrp),_sc,_sc*onlrp,0,c_white,1)
-				draw_sprite_ext(_t,_f,_xx,_yy+(ya+_sc)*onlrp,_sc,_sc*onlrp,0,c_white,1)
-				draw_sprite_ext(_t,_f,_xx,_yy+(ya-_sc)*onlrp,_sc,_sc*onlrp,0,c_white,1)
+				draw_sprite_ext(_t,-1,_xx+_sc,_yy+(ya*onlrp),_sc,_sc*onlrp,0,c_white,1)
+				draw_sprite_ext(_t,-1,_xx-_sc,_yy+(ya*onlrp),_sc,_sc*onlrp,0,c_white,1)
+				draw_sprite_ext(_t,-1,_xx,_yy+(ya+_sc)*onlrp,_sc,_sc*onlrp,0,c_white,1)
+				draw_sprite_ext(_t,-1,_xx,_yy+(ya-_sc)*onlrp,_sc,_sc*onlrp,0,c_white,1)
 				gpu_set_fog(false,c_white,0,0)
 			}
 			pal_swap_set(spr_pal[_s], select_pal[_s], false)
-			draw_sprite_ext(_t,_f,_xx,_yy+(ya*onlrp),_sc,_sc*onlrp,0,c_white,1)
+			draw_sprite_ext(_t,-1,_xx,_yy+(ya*onlrp),_sc,_sc*onlrp,0,c_white,1)
 			shader_reset()
 			if _sc > 0.35
-				pattern_draw(_t,_f,_xx,_yy+(ya*onlrp),_sc,_sc*onlrp,0,c_white,1,global.PlayerCharacters[_s].sprites.player.pattern, global.PlayerCharacters[_s].sprites.player.patcolours, spr_pal[_s], select_pal[_s])
-			draw_sprite_ext(_t,_f,_xx,_yy+(ya*onlrp),_sc,_sc*onlrp,0,c_black,(2-_sc)/2)
+				pattern_draw(_t,-1,_xx,_yy+(ya*onlrp),_sc,_sc*onlrp,0,c_white,1,global.PlayerCharacters[_s].sprites.player.pattern, global.PlayerCharacters[_s].sprites.player.patcolours, spr_pal[_s], select_pal[_s])
+			draw_sprite_ext(_t,-1,_xx,_yy+(ya*onlrp),_sc,_sc*onlrp,0,c_black,(2-_sc)/2)
 		}
 	}
 }
@@ -58,10 +57,7 @@ _p(0,selectadd,_x,_y)
 
 draw_set_halign(1)
 draw_set_valign(1)
-var _sl1 = selectthinglrp >= 0.5 ? oldoldSelect : select
-var _n = $"character_{global.PlayerCharacters[_sl1].ps}"
-if (_sl1 == chars.soda) _n += $"{clamp(select_pal[_sl1]-1, 0, sprite_get_width(spr_playersoda_idle)-1)}"
-_n = string_dict(_n)
+var _sl1 = selectthinglrp >= 0.5 ? oldoldSelect : select, _n = string_dict($"character_{global.PlayerCharacters[_sl1].ps}")
 if palmode_lrp < 1
 {
 	draw_set_font(global.creditsfont)
