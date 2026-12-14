@@ -292,14 +292,16 @@ switch (m.anchor)
 
 draw_set_colour(c_white);
 
-if (changingBind)
+if (changingBindLrp > 0)
 {
-    draw_set_alpha(0.5);
+    draw_set_alpha(changingBindLrp*0.5);
     draw_rectangle_colour(0, 0, 960, 540, 0,0,0,0, false);
-    draw_set_alpha(1);
-    draw_set_font(global.bigfont);
+    draw_set_alpha(changingBindLrp);
+    draw_set_font(global.creditsfont);
     draw_set_halign(fa_center);
     draw_textEX(960 / 2, 540 / 2, $"Press any input to bind!#{ceil(changingBindTimeout/60)}");
+	draw_set_halign(0)
+	draw_set_alpha(1);
 }
 
 if desc_alpha > 0

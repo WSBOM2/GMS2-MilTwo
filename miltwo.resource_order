@@ -961,7 +961,6 @@
     {"name":"spr_dressermenu_palgridP","order":10,"path":"sprites/spr_dressermenu_palgridP/spr_dressermenu_palgridP.yy",},
     {"name":"spr_dressermenu_palgridPOM","order":5,"path":"sprites/spr_dressermenu_palgridPOM/spr_dressermenu_palgridPOM.yy",},
     {"name":"spr_dressermenu_palgridS","order":12,"path":"sprites/spr_dressermenu_palgridS/spr_dressermenu_palgridS.yy",},
-    {"name":"spr_dressermenu_palgridV","order":9,"path":"sprites/spr_dressermenu_palgridV/spr_dressermenu_palgridV.yy",},
     {"name":"spr_dressermenu_panel","order":8,"path":"sprites/spr_dressermenu_panel/spr_dressermenu_panel.yy",},
     {"name":"spr_dresserTTWOB","order":6,"path":"sprites/spr_dresserTTWOB/spr_dresserTTWOB.yy",},
     {"name":"spr_dudle_close_old","order":9,"path":"sprites/spr_dudle_close_old/spr_dudle_close_old.yy",},

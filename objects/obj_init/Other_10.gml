@@ -30,22 +30,22 @@ enum chars
 	preoutman
 }
 var _ex = [
-	["player", ""],
-	["milton", "M"],
-	["skatenic", "S"],
+	["player", "", 0],
+	["milton", "M", 0],
+	["skatenic", "S", 0],
 	
-	["player3", "B3"],
-	["player2", "B2"],
-	["player1", "B1"],
-	["player0", "B0"],
+	["player3", "B3", 1],
+	["player2", "B2", 1],
+	["player1", "B1", 1],
+	["player0", "B0", 1],
 	
-	["preoutman", "POM"]
+	["preoutman", "POM", 1]
 ];
 
 for (var i = 0; i < array_length(_ex); i++)
 {
 	var _char = _ex[i]
-	global.PlayerCharacters[i] = {ps: _char[0], ms: _char[1]}
+	global.PlayerCharacters[i] = {ps: _char[0], ms: _char[1], ct: _char[2]}
 	var _sprites = playerUtil_spr(i)
 	global.PlayerCharacters[i].sprites = _sprites
 	global.PlayerCharacters[i].patColors = _sprites.player.patcolours

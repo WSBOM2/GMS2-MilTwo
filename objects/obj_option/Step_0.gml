@@ -1,3 +1,4 @@
+changingBindLrp = lerp(changingBindLrp, changingBind, 0.15)
 if instance_exists(obj_miltwoCredits) || instance_exists(obj_optionModded)
 {
 	buffer = 2

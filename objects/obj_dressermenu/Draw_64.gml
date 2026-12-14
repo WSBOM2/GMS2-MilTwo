@@ -1,3 +1,5 @@
+if onlrp <= 0
+	exit
 draw_set_alpha(onlrp*0.5)
 draw_rectangle_colour(0, lerp(270,0,onlrp),960,lerp(270,540,onlrp),0,0,0,0,false)
 draw_set_alpha(1)
@@ -69,6 +71,19 @@ if palmode_lrp > 0
 	draw_set_font(global.smallfont)
 	draw_text_transformed(_x-(100+string_width(_n)/2)*palmode_lrp, lerp(540-64, 270, palmode_lrp),_n,1,(onlrp*palmode_lrp*abs(selectthinglrp-0.5)*2),0)
 }
-draw_set_font(-1)
-draw_set_halign(0)
+draw_set_halign(2)
 draw_set_valign(0)
+draw_set_font(global.creditsfont)
+if palmode_lrp > 0
+{
+	draw_set_alpha(palmode_lrp*onlrp)
+	draw_textEX(960+lerp(256,-16,onlrp),16, "[U][D][L][R] : Scroll Palettes#[G] : Back#[J] : Apply")
+}
+if palmode_lrp < 1
+{
+	draw_set_alpha((1-palmode_lrp)*onlrp)
+	draw_textEX(960+lerp(256,-16,onlrp),16, "[L][R] : Scroll Sections#[U][D] : Scroll Characters#[G] : Back#[J] : Select#")
+}
+draw_set_halign(0)
+draw_set_alpha(1)
+draw_set_font(-1)
