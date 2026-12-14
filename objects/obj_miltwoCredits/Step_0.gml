@@ -7,4 +7,8 @@ with obj_player
 	y = -200
 }
 
-y -= 1
+vspeed = lerp(vspeed, (mky_up - mky_down) * 12, 0.2)
+y = lerp(y, clamp(y, (array_length(info)-1)*-200, 200), 0.3)
+
+if mky_slap2 || pky_grab2
+	instance_destroy()

@@ -565,9 +565,19 @@ add_option_press(MODDED, "option_modded_menuonline", function()
 	generalReset()
 	room_goto(rm_menu_onlineSetup)
 });
-add_option_press(MODDED, "option_credits", function()
+add_option_press(MODDED, "option_modded_credits", function()
 {
 	instance_create(0,0,obj_miltwoCredits)
+});
+add_option_press(MODDED, "option_modded_redosetup", function()
+{
+	var _q = show_question("Are you sure, do you want to redo the setup?")
+	if _q
+	{
+		scr_setup_delete()
+		show_message("Please restart the game to redo the setup now!")
+		game_end()
+	}
 });
 array_push(menus, AUDIO);
 array_push(menus, VIDEO);

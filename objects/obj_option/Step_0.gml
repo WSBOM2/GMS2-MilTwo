@@ -1,4 +1,4 @@
-if instance_exists(obj_optionModded)
+if instance_exists(obj_miltwoCredits) || instance_exists(obj_optionModded)
 {
 	buffer = 2
 	exit

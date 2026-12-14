@@ -134,6 +134,7 @@ global.connected = false
 // -- misc --
 global.secretOriginRoom = -4
 generalReset()
+scr_setup_clean()
 
 // -- load dictionary --
 ds_map_clear(global.stringDict)
@@ -171,27 +172,4 @@ _e(obj_handlerInput)
 _e(obj_handlerMusic)
 _e(obj_handlerPause)
 _e(obj_player)
-if keyboard_check(vk_shift)
-{
-	var _as = get_string("enter room/object test", "")
-	var _ar = asset_get_index(_as)
-	if _ar >= 0
-	{
-		if string_starts_with(_as, "obj_")
-		{
-			if object_exists(_ar)
-			{
-				instance_create(0,0,_ar)
-				instance_destroy()
-				exit
-			}
-		}
-		else if room_exists(_ar)
-		{
-			room_goto(_ar)
-			instance_destroy()
-			exit
-		}
-	}
-}
 instance_create(0,0,obj_disclaimer)

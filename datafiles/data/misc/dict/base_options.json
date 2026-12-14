@@ -7,7 +7,6 @@
 	"option_video": "VIDEO",
 	"option_controls": "CONTROLS",
 	"option_modded": "MODDED",
-	"option_credits": "MILTWO CREDITS",
 
 	"option_audio_master": "MASTER",
 	"option_audio_music": "MUSIC",
@@ -37,6 +36,10 @@
 	"option_add_bind": "[J] Add Bind",
 	"option_clear_binds": "[T] Clear Binds",
 
+	"option_modded_title_credits": "CREDITS",
+	"option_modded_desc_credits": "look at all the lovely people that worked on this project!",
+	"option_modded_title_redosetup": "REDO SETUP OOBE",
+	"option_modded_desc_redosetup": "lets you do the setup at the start of the game again.\n(cant be skipped when choosing this)",
 	"option_modded_title_menucustom": "MENU : CUSTOM",
 	"option_modded_desc_menucustom": "change entirely new content for the mod here!",
 	"option_modded_title_betterwaybackyard": "IMPROVED WAY BACKYARD",

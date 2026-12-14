@@ -56,12 +56,10 @@ array_push(talkstrs, ["Uhh, what's next...", 9, -4, 1])
 array_push(talkstrs, ["Oh.. Well there is nothing else! Welp see you later!", 8, -4, 1])
 array_push(talkstrs, ["", 6, function()
 {
-	var _f = file_text_open_write(game_save_id + "setupdone.txt")
-	file_text_write_string(_f, "this file is here so the game knows you finished the oobe setup")
-	file_text_close(_f)
-	
-	instance_destroy()
-	room_goto(rm_menu_mainMenu)
+	var _f = file_text_open_write(game_save_id + $"setupdone_v{global.setupversion}.txt")file_text_write_string(_f, ".")file_text_close(_f)
+	with obj_player
+		targetRoom = rm_menu_mainMenu
+	scr_fadeout()
 }, 0])
 
 

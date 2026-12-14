@@ -48,7 +48,7 @@ else
 		else if _total > 0 && _suc <= 0
 			_str = "No files were transfered.. Failed"
 		if _str != ""
-			instance_create(0,0,obj_setupMessage,{text: _str})
+			instance_create(0,0,obj_message,{text: _str})
 	}
 	exit
 }

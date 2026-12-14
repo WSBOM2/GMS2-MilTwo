@@ -17,12 +17,12 @@ if active
 }
 else
 {
-	spd -= 0.025
-	image_alpha += spd/48
+	spd -= 0.05
+	image_alpha += spd/55
 	x += spd
 	if x < 0
 	{
-		if file_exists(game_save_id+"setupdone.txt")
+		if file_exists(game_save_id+$"setupdone_v{global.setupversion}.txt")
 		{
 			with obj_player
 				targetRoom = rm_menu_mainMenu
