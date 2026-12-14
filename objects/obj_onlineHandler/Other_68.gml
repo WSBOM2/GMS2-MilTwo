@@ -145,9 +145,9 @@ if async_load[? "type"] == network_type_data
 						image_blend = make_colour_hsv(0,0,buffer_read(buff, buffer_u8))
 	                    state = buffer_read(buff, buffer_u8)
 						depth = buffer_read(buff, buffer_u8)-122
-	                    spr_palette = buffer_read(buff, buffer_u16)
-	                    spr_pattern = buffer_read(buff, buffer_u16)
-						spr_patterncol = buffer_read(buff, buffer_u16)
+	                    spr_palette = buffer_read(buff, buffer_s16)
+	                    spr_pattern = buffer_read(buff, buffer_s16)
+						spr_patterncol = buffer_read(buff, buffer_s16)
 						palIndex = buffer_read(buff, buffer_u8)
 						
 						var _huntmode = buffer_read(buff, buffer_s8)-4

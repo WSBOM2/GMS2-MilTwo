@@ -40,6 +40,8 @@ if playerupdate >= 2
 		    palIndex: obj_player.palIndex,
 		    breakdance: obj_player.breakdancespeed >= 0.5 && obj_player.sprite_index == obj_player.sprites.breakdance,
 		}
+		if is_array(oldplayer.spr_pattern)
+			oldplayer.spr_pattern = oldplayer.spr_pattern[oldplayer.palIndex]
 	}
 	var _prophunt = global.prophuntmode.active && instance_exists(obj_onlineProphunt)
 	var _isprop = _prophunt && global.prophuntmode.select >= 0
@@ -56,9 +58,9 @@ if playerupdate >= 2
 	buffer_write(playerBuff, buffer_u8, floor(clamp(colour_get_value(p.image_blend),0,255)))
 	buffer_write(playerBuff, buffer_u8, p.state)
 	buffer_write(playerBuff, buffer_u8, floor(clamp(p.depth+122,0,255)))
-	buffer_write(playerBuff, buffer_u16, p.spr_palette)
-	buffer_write(playerBuff, buffer_u16, p.spr_pattern)
-	buffer_write(playerBuff, buffer_u16, p.spr_patterncol)
+	buffer_write(playerBuff, buffer_s16, p.spr_palette)
+	buffer_write(playerBuff, buffer_s16, p.spr_pattern)
+	buffer_write(playerBuff, buffer_s16, p.spr_patterncol)
 	buffer_write(playerBuff, buffer_u8, p.palIndex)
 	if _prophunt
 		buffer_write(playerBuff, buffer_u8, global.prophuntmode.select+4)
